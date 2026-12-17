@@ -15,7 +15,6 @@ Responsable du fonctionnement interne du jeu.
   Interface graphique et systèmes
   
   Responsable de l'affichage et des fonctionnalités périphériques.
-- Mise en place de Pygame (si autorisé).
 - Affichage du labyrinthe, de Pac-Man et des fantômes.
 - Gestion du clavier et des événements.
 - Menu principal et écran de pause.
@@ -25,4 +24,4 @@ Responsable du fonctionnement interne du jeu.
 - Intégration du package A-Maze-ing.
 
 
-a voir si on peut utiliser pygame ou mlx 
+on utilise mlx
