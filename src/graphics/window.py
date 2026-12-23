@@ -36,10 +36,10 @@ class Window:
 
     def close_window(self):
         self.m.mlx_key_hook(self.win, self._on_key, None)
-        self.m.mlx_hook(self.win, 33, 0, self.on_close, None)
+        self.m.mlx_hook(self.win, 33, 0, self._on_close, None)
 
 
-rr = Window(1000, 800)
+rr = Window(800, 600)
 rr.close_window()
 rr.m.mlx_string_put(rr.mlx_ptr, rr.win, 0, 0, 0xFFFFFFFF, "hello world")
 img_ptr = rr.m.mlx_new_image(rr.mlx_ptr, 200, 200)
